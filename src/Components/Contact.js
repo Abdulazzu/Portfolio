@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+// import React, { useState } from "react";
 
 const Contact = ({ data }) => {
     // const [name, setName] = useState("");
@@ -17,15 +17,15 @@ const Contact = ({ data }) => {
         var contactMessage = data.contactmessage;
     }
 
-    const submitForm = () => {
-        // window.open(
-        //     `mailto:${contactEmail}?subject=${encodeURIComponent(
-        //         subject
-        //     )}&body=${encodeURIComponent(name)} (${encodeURIComponent(
-        //         email
-        //     )}): ${encodeURIComponent(message)}`
-        // );
-    };
+    // const submitForm = () => {
+    //     window.open(
+    //         `mailto:${contactEmail}?subject=${encodeURIComponent(
+    //             subject
+    //         )}&body=${encodeURIComponent(name)} (${encodeURIComponent(
+    //             email
+    //         )}): ${encodeURIComponent(message)}`
+    //     );
+    // };
 
     return (
         <section id="contact">

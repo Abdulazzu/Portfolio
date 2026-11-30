@@ -17,8 +17,6 @@ const App = () => {
             .then((data) => {
                 setResumeData(data);
             });
-
-        console.log('resume data : ', resumeData);
     }, []);
 
     return (
