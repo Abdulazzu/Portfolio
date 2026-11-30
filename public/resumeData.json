@@ -1,0 +1,114 @@
+{
+  "main": {
+    "name": "Abdul Azeez GM",
+    "occupation": "Tech lead in mobile stack",
+    "description": "I eat, sleep and breathe technologies (Flutter, React JS, Next JS, React Native, Supabase, Convex, Node JS, Nest JS, Sql, Mongo db)",
+    "image": "profilepic.jpg",
+    "bio": "Hi there! I am Abdul Azeez! I've been coding for over 8 years now. As a mobile stack and Full Stack developer I've worked with startups to help build & scale their companies. Accomplished Lead Software Engineer with 8+ years of expertise in architecting high-performance mobile and web ecosystems. Specialized in Flutter (5+ years) and React/Next.js development, focused on delivering scalable enterprise solutions through Clean Architecture and SOLID principles. Proven leader in managing cross-functional teams, optimizing app performance by up to 30%, and bridging the gap between native Android and modern web stacks.",
+    "contactmessage": "Get in touch with me!",
+    "email": "abdul.azzu4@gmail.com",
+    "phone": "+91 9738219775",
+    "address": {
+      "street": "Ganganagar, RT nagar post,",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "zip": "560032"
+    },
+    "website": "https://www.papareact.com/course",
+    "resumedownload": "http://papareact.com",
+    "social": [
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/abdul-azeez-54623754/",
+        "className": "fa fa-linkedin"
+      }
+    ]
+  },
+  "resume": {
+    "skillmessage": "My Programming Language Proficiency",
+    "education": [
+      {
+        "school": "The Oxford college of science - (Bengaluru, India)",
+        "degree": "Msc, Computer Science",
+        "graduated": "Aug 2015",
+        "description": "Graduated with First Class Honours"
+      }
+    ],
+    "work": [
+      {
+        "company": "Tereotech solution Pvt Ltd",
+        "title": "Mobile stack lead, fullstack development & AI",
+        "years": "March 2020 - Present",
+        "description": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "Flutter",
+        "level": "100%"
+      },
+      {
+        "name": "ReactJs & NextJS",
+        "level": "100%"
+      },
+      {
+        "name": "React Native",
+        "level": "60%"
+      },
+      {
+        "name": "Python",
+        "level": "55%"
+      },
+      {
+        "name": "Git",
+        "level": "70%"
+      },
+      {
+        "name": "JavaScript",
+        "level": "80%"
+      },
+      {
+        "name": "Web Development",
+        "level": "90%"
+      },
+      {
+        "name": "AI",
+        "level": "60%"
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": [
+      {
+        "title": "Snapchat Clone (React JS)",
+        "category": "",
+        "image": "snapchat.jpg",
+        "url": "https://youtu.be/1kGISk5ft2w"
+      },
+      {
+        "title": "Gmail Clone (React JS)",
+        "category": "",
+        "image": "gmail.jpg",
+        "url": "https://youtu.be/b7nrXjS6Dqs"
+      },
+      {
+        "title": "LinkedIn Clone (React JS)",
+        "category": "",
+        "image": "linkedin.jpg",
+        "url": "https://youtu.be/QaYts9sPmcY"
+      }
+    ]
+  },
+  "testimonials": {
+    "testimonials": [
+      {
+        "text": "Sonny is absolutely excellent, his depth of knowledge & his mentorship really meant a lot to us... I would definitely recommend",
+        "user": "Jorge Fouto"
+      },
+      {
+        "text": "Learning with Sonny has been AWESOME, he makes learning React so easy and approachable, you'll finally feel like you know what's going on!",
+        "user": "Adam Curtis"
+      }
+    ]
+  }
+}
