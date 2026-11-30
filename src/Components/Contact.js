@@ -1,10 +1,10 @@
 import React, { useState } from "react";
 
 const Contact = ({ data }) => {
-    const [name, setName] = useState("");
-    const [email, setEmail] = useState("");
-    const [subject, setSubject] = useState("");
-    const [message, setMessage] = useState("");
+    // const [name, setName] = useState("");
+    // const [email, setEmail] = useState("");
+    // const [subject, setSubject] = useState("");
+    // const [message, setMessage] = useState("");
 
     if (data) {
         var contactName = data.name;
