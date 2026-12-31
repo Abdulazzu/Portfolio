@@ -24,9 +24,9 @@ const App = () => {
             <Header data={resumeData.main} />
             <About data={resumeData.main} />
             <Resume data={resumeData.resume} />
+            <SemProjects data={resumeData.freelance} />
             {/* <Portfolio data={resumeData.portfolio} />
             <Testimonials data={resumeData.testimonials} />*/}
-            <SemProjects data={resumeData.freelance} />
             <Contact data={resumeData.main} />
             <Footer data={resumeData.main} />
         </div>

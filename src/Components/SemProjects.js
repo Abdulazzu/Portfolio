@@ -1,16 +1,23 @@
 const css = `
-.sp { max-width: 1000px; margin: 0 auto; padding: 64px 20px; color: inherit; }
-.sp h2 { font-size: 2rem; margin: 0 0 8px; color: inherit; }
-.sp h3 { font-size: 1.2rem; margin: 40px 0 14px; color: inherit; }
-.sp p { line-height: 1.6; margin: 0; opacity: .85; }
-.sp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.sp-card { border: 1px solid rgba(128,128,128,.35); border-radius: 14px; padding: 18px; }
-.sp-card strong { display: block; margin-bottom: 6px; }
-.sp-chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
-.sp-chips li { border: 1px solid rgba(128,128,128,.35); border-radius: 20px; padding: 6px 14px; font-size: .9rem; }
-.sp ul.sp-list { line-height: 1.9; margin: 0; padding-left: 20px; }
-.sp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
-.sp-actions a { padding: 12px 22px; border-radius: 30px; border: 1px solid currentColor; color: inherit; text-decoration: none; font-weight: 600; }
+#freelance.sp {
+  padding: 72px max(20px, calc((100% - 1000px) / 2));
+  background: #242424;
+  border-top: 4px solid #f06000;
+  border-bottom: 4px solid #f06000;
+  color: #e8e8e8;
+}
+#freelance h2 { color: #fff; font-size: 34px; line-height: 1.3; margin: 0 0 16px; }
+#freelance h3 { color: #ff8a3d; font-size: 22px; margin: 44px 0 18px; }
+#freelance p { color: #e8e8e8; font-size: 18px; line-height: 1.7; margin: 0; }
+#freelance .sp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+#freelance .sp-card { background: #303030; border: 1px solid #4a4a4a; border-radius: 14px; padding: 22px; color: #e0e0e0; font-size: 16px; line-height: 1.6; }
+#freelance .sp-card strong { display: block; color: #fff; font-size: 19px; margin-bottom: 8px; }
+#freelance .sp-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+#freelance .sp-chips li { background: #303030; border: 1px solid #6a6a6a; border-radius: 24px; padding: 9px 18px; margin: 0; color: #fff; font-size: 16px; line-height: 1.4; }
+#freelance ul.sp-list { margin: 0; padding-left: 20px; color: #e8e8e8; font-size: 17px; line-height: 2; }
+#freelance .sp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px; }
+#freelance .sp-actions a { padding: 14px 24px; border-radius: 30px; border: 2px solid #f06000; color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; }
+#freelance .sp-actions a:first-child { background: #f06000; color: #111; }
 `;
 
 export default function SemProjects({ data }) {
