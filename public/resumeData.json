@@ -77,6 +77,76 @@
       }
     ]
   },
+  "freelance": {
+    "title": "Freelance: Semester Project Mentorship",
+    "tagline": "Code today, lead tomorrow.",
+    "description": "I guide computer science students in planning, building and understanding their semester projects.",
+    "audience": ["BTech", "BCA", "MCA", "BSc", "MSc in CS"],
+    "services": [
+      {
+        "title": "Web Applications",
+        "detail": "React.js, Next.js, Tailwind CSS"
+      },
+      {
+        "title": "Mobile Apps",
+        "detail": "Android & iOS with Flutter"
+      },
+      {
+        "title": "AI & Machine Learning",
+        "detail": "Python + ML/DL"
+      },
+      {
+        "title": "Face Recognition",
+        "detail": "Biometric systems"
+      },
+      {
+        "title": "Full-Stack Projects",
+        "detail": "Node.js, Next.js, NestJS, databases"
+      },
+      {
+        "title": "Customized Projects",
+        "detail": "Built around your idea"
+      }
+    ],
+    "technologies": [
+      "Android",
+      "Flutter",
+      "React Native",
+      "React JS",
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js",
+      "NestJS",
+      "Python",
+      "SQL",
+      "MongoDB",
+      "Prisma",
+      "Supabase",
+      "Convex",
+      "Face Recognition"
+    ],
+    "support": [
+      "Expert mentorship and best practices",
+      "Clean, well-documented code",
+      "Help with project reports and presentations",
+      "Viva preparation",
+      "Deployment and post-project support"
+    ],
+    "projectIdeas": [
+      "E-Commerce Web App",
+      "Chat & Collaboration Tool",
+      "College Management System",
+      "Food Delivery App",
+      "Real-Time Event Platform",
+      "Face Recognition Attendance",
+      "AI Resume Analyzer"
+    ],
+    "contact": {
+      "whatsapp": "919738219775",
+      "phone": "+91 9738219775",
+      "email": "abdul.azzu4@gmail.com"
+    }
+  },
   "portfolio": {
     "projects": [
       {

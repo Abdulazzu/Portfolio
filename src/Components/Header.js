@@ -44,6 +44,11 @@ const Header = ({ data }) => {
                             Resume
                         </a>
                     </li>
+                    <li>
+                        <a className="smoothscroll" href="#freelance">
+                            Freelance Projects
+                        </a>
+                    </li>
                     {/* <li>
                         <a className="smoothscroll" href="#portfolio">
                             Works
